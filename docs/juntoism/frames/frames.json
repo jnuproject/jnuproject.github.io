@@ -7,11 +7,32 @@
       "width": 1200,
       "height": 1776,
       "slots": [
-        { "x": 48, "y": 48, "width": 535, "height": 625 },
-        { "x": 617, "y": 48, "width": 535, "height": 625 },
-        { "x": 48, "y": 707, "width": 535, "height": 625 },
-        { "x": 617, "y": 707, "width": 535, "height": 625 }
-      ]
+        {
+          "x": 48,
+          "y": 48,
+          "width": 535,
+          "height": 625
+        },
+        {
+          "x": 617,
+          "y": 48,
+          "width": 535,
+          "height": 625
+        },
+        {
+          "x": 48,
+          "y": 707,
+          "width": 535,
+          "height": 625
+        },
+        {
+          "x": 617,
+          "y": 707,
+          "width": 535,
+          "height": 625
+        }
+      ],
+      "hidden": true
     },
     {
       "file": "FRAME2.png",
@@ -20,10 +41,30 @@
       "width": 2400,
       "height": 3600,
       "slots": [
-        { "x": 1271, "y": 252, "width": 1015, "height": 1235 },
-        { "x": 122, "y": 846, "width": 1037, "height": 1235 },
-        { "x": 1274, "y": 1534, "width": 1019, "height": 1231 },
-        { "x": 130, "y": 2128, "width": 1026, "height": 1249 }
+        {
+          "x": 1271,
+          "y": 252,
+          "width": 1015,
+          "height": 1235
+        },
+        {
+          "x": 122,
+          "y": 846,
+          "width": 1037,
+          "height": 1235
+        },
+        {
+          "x": 1274,
+          "y": 1534,
+          "width": 1019,
+          "height": 1231
+        },
+        {
+          "x": 130,
+          "y": 2128,
+          "width": 1026,
+          "height": 1249
+        }
       ]
     },
     {
@@ -33,10 +74,30 @@
       "width": 2400,
       "height": 3600,
       "slots": [
-        { "x": 166, "y": 389, "width": 1008, "height": 1228 },
-        { "x": 1235, "y": 389, "width": 1012, "height": 1228 },
-        { "x": 166, "y": 1674, "width": 1008, "height": 1228 },
-        { "x": 1235, "y": 1674, "width": 1012, "height": 1228 }
+        {
+          "x": 166,
+          "y": 389,
+          "width": 1008,
+          "height": 1228
+        },
+        {
+          "x": 1235,
+          "y": 389,
+          "width": 1012,
+          "height": 1228
+        },
+        {
+          "x": 166,
+          "y": 1674,
+          "width": 1008,
+          "height": 1228
+        },
+        {
+          "x": 1235,
+          "y": 1674,
+          "width": 1012,
+          "height": 1228
+        }
       ]
     },
     {
@@ -47,10 +108,30 @@
       "height": 1448,
       "photoEffect": "digicam",
       "slots": [
-        { "x": 34, "y": 51, "width": 468, "height": 479 },
-        { "x": 585, "y": 52, "width": 459, "height": 477 },
-        { "x": 39, "y": 729, "width": 460, "height": 497 },
-        { "x": 585, "y": 729, "width": 459, "height": 496 }
+        {
+          "x": 34,
+          "y": 51,
+          "width": 468,
+          "height": 479
+        },
+        {
+          "x": 585,
+          "y": 52,
+          "width": 459,
+          "height": 477
+        },
+        {
+          "x": 39,
+          "y": 729,
+          "width": 460,
+          "height": 497
+        },
+        {
+          "x": 585,
+          "y": 729,
+          "width": 459,
+          "height": 496
+        }
       ]
     },
     {
@@ -61,10 +142,30 @@
       "height": 5400,
       "photoEffect": "photomaton",
       "slots": [
-        { "x": 28, "y": 78, "width": 965, "height": 1278 },
-        { "x": 29, "y": 1423, "width": 965, "height": 1262 },
-        { "x": 30, "y": 2755, "width": 964, "height": 1250 },
-        { "x": 29, "y": 4070, "width": 965, "height": 1238 }
+        {
+          "x": 28,
+          "y": 78,
+          "width": 965,
+          "height": 1278
+        },
+        {
+          "x": 29,
+          "y": 1423,
+          "width": 965,
+          "height": 1262
+        },
+        {
+          "x": 30,
+          "y": 2755,
+          "width": 964,
+          "height": 1250
+        },
+        {
+          "x": 29,
+          "y": 4070,
+          "width": 965,
+          "height": 1238
+        }
       ]
     },
     {
@@ -73,10 +174,93 @@
       "width": 1200,
       "height": 1776,
       "slots": [
-        { "x": 116, "y": 238, "width": 352, "height": 261 },
-        { "x": 449, "y": 782, "width": 352, "height": 261 },
-        { "x": 116, "y": 1326, "width": 352, "height": 261 }
+        {
+          "x": 116,
+          "y": 238,
+          "width": 352,
+          "height": 261
+        },
+        {
+          "x": 449,
+          "y": 782,
+          "width": 352,
+          "height": 261
+        },
+        {
+          "x": 116,
+          "y": 1326,
+          "width": 352,
+          "height": 261
+        }
+      ],
+      "hidden": true
+    },
+    {
+      "file": "yeoul-night-paper.png",
+      "name": "화이트",
+      "width": 1080,
+      "height": 1920,
+      "background": "#ffffff",
+      "slots": [
+        {
+          "x": 52,
+          "y": 237,
+          "width": 472,
+          "height": 710
+        },
+        {
+          "x": 547,
+          "y": 60,
+          "width": 472,
+          "height": 710
+        },
+        {
+          "x": 52,
+          "y": 973,
+          "width": 472,
+          "height": 710
+        },
+        {
+          "x": 547,
+          "y": 796,
+          "width": 472,
+          "height": 710
+        }
+      ]
+    },
+    {
+      "file": "yeoul-night-stars.png",
+      "name": "블랙",
+      "width": 1080,
+      "height": 1920,
+      "background": "#000000",
+      "slots": [
+        {
+          "x": 57,
+          "y": 251,
+          "width": 457,
+          "height": 684
+        },
+        {
+          "x": 566,
+          "y": 251,
+          "width": 457,
+          "height": 684
+        },
+        {
+          "x": 57,
+          "y": 988,
+          "width": 457,
+          "height": 685
+        },
+        {
+          "x": 566,
+          "y": 988,
+          "width": 457,
+          "height": 685
+        }
       ]
     }
-  ]
+  ],
+  "catalogOnly": true
 }

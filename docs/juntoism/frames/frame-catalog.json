@@ -31,7 +31,8 @@
           "width": 535,
           "height": 625
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "file": "FRAME2.png",
@@ -191,7 +192,75 @@
           "width": 352,
           "height": 261
         }
+      ],
+      "hidden": true
+    },
+    {
+      "file": "yeoul-night-paper.png",
+      "name": "화이트",
+      "width": 1080,
+      "height": 1920,
+      "background": "#ffffff",
+      "slots": [
+        {
+          "x": 52,
+          "y": 237,
+          "width": 472,
+          "height": 710
+        },
+        {
+          "x": 547,
+          "y": 60,
+          "width": 472,
+          "height": 710
+        },
+        {
+          "x": 52,
+          "y": 973,
+          "width": 472,
+          "height": 710
+        },
+        {
+          "x": 547,
+          "y": 796,
+          "width": 472,
+          "height": 710
+        }
+      ]
+    },
+    {
+      "file": "yeoul-night-stars.png",
+      "name": "블랙",
+      "width": 1080,
+      "height": 1920,
+      "background": "#000000",
+      "slots": [
+        {
+          "x": 57,
+          "y": 251,
+          "width": 457,
+          "height": 684
+        },
+        {
+          "x": 566,
+          "y": 251,
+          "width": 457,
+          "height": 684
+        },
+        {
+          "x": 57,
+          "y": 988,
+          "width": 457,
+          "height": 685
+        },
+        {
+          "x": 566,
+          "y": 988,
+          "width": 457,
+          "height": 685
+        }
       ]
     }
-  ]
+  ],
+  "catalogOnly": true
 }
