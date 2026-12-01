@@ -260,6 +260,39 @@
           "height": 685
         }
       ]
+    },
+    {
+      "file": "yeoul-night-red.png",
+      "name": "레드",
+      "width": 1080,
+      "height": 1920,
+      "background": "#000000",
+      "slots": [
+        {
+          "x": 64,
+          "y": 77,
+          "width": 465,
+          "height": 690
+        },
+        {
+          "x": 554,
+          "y": 77,
+          "width": 465,
+          "height": 690
+        },
+        {
+          "x": 64,
+          "y": 792,
+          "width": 465,
+          "height": 690
+        },
+        {
+          "x": 554,
+          "y": 792,
+          "width": 465,
+          "height": 690
+        }
+      ]
     }
   ],
   "catalogOnly": true
