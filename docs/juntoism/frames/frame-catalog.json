@@ -196,6 +196,40 @@
       "hidden": true
     },
     {
+      "file": "yeoul-night-red.png",
+      "name": "레드",
+      "width": 1080,
+      "height": 1920,
+      "background": "#000000",
+      "slots": [
+        {
+          "x": 64,
+          "y": 77,
+          "width": 465,
+          "height": 690
+        },
+        {
+          "x": 554,
+          "y": 77,
+          "width": 465,
+          "height": 690
+        },
+        {
+          "x": 64,
+          "y": 792,
+          "width": 465,
+          "height": 690
+        },
+        {
+          "x": 554,
+          "y": 792,
+          "width": 465,
+          "height": 690
+        }
+      ],
+      "version": "723c38314f4309b4e855ee7a31cda6e004afaba5322b76c23526ccadb9208061"
+    },
+    {
       "file": "yeoul-night-paper.png",
       "name": "화이트",
       "width": 1080,
@@ -262,40 +296,6 @@
         }
       ],
       "version": "8bece16839e5f500c0e47192843dfd7263bf584b23d50242e79cae97b42d339c"
-    },
-    {
-      "file": "yeoul-night-red.png",
-      "name": "레드",
-      "width": 1080,
-      "height": 1920,
-      "background": "#000000",
-      "slots": [
-        {
-          "x": 64,
-          "y": 77,
-          "width": 465,
-          "height": 690
-        },
-        {
-          "x": 554,
-          "y": 77,
-          "width": 465,
-          "height": 690
-        },
-        {
-          "x": 64,
-          "y": 792,
-          "width": 465,
-          "height": 690
-        },
-        {
-          "x": 554,
-          "y": 792,
-          "width": 465,
-          "height": 690
-        }
-      ],
-      "version": "723c38314f4309b4e855ee7a31cda6e004afaba5322b76c23526ccadb9208061"
     }
   ],
   "catalogOnly": true
